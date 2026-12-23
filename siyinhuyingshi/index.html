@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四铟虎影视_四铟虎影视官网_四铟虎影视作品与会员服务</title>
+<meta name="description" content="四铟虎影视品牌官网，提供四铟虎影视作品片单、幕后团队介绍、放映与会员服务、常见问题与官方资讯，长期更新。">
+<meta name="keywords" content="四铟虎影视,四铟虎影视官网,四铟虎影视作品,四铟虎影视会员,四铟虎影视资讯">
+<meta name="theme-color" content="#12313e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12313e;
+  --brand-2:#1d4d5f;
+  --accent:#e4a15b;
+  --accent-2:#f2c48a;
+  --ink:#152429;
+  --ink-2:#3c525a;
+  --line:#d7e2e5;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,49,62,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.02em}
+h1{font-size:clamp(24px,3.2vw,40px)}
+h2{font-size:clamp(20px,2.2vw,28px)}
+h3{font-size:clamp(17px,1.4vw,20px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#12313e;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部 */
+.topbar{background:var(--brand);color:#dbe8ec;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand)}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;letter-spacing:1px;
+  flex:0 0 auto;
+}
+.menu{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+  transition:background .22s,color .22s;
+}
+.menu a:hover{background:#e2eef1;color:var(--brand)}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:9px 13px;font-size:.92rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef6f8;overflow:hidden;
+  background:linear-gradient(115deg,rgba(18,49,62,.94) 8%,rgba(29,77,95,.82) 52%,rgba(18,49,62,.72) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.30;mix-blend-mode:screen;z-index:0;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:64px 0 72px;align-items:center}
+.hero h1{margin:.2em 0 .4em}
+.hero p.lead{font-size:1.04rem;color:#d7e6ea;margin:0 0 22px}
+.hero .tag{
+  display:inline-block;background:rgba(228,161,91,.18);border:1px solid rgba(242,196,138,.55);
+  color:var(--accent-2);padding:5px 13px;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:11px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn.primary{background:var(--accent);color:#2a1a06}
+.btn.primary:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(228,161,91,.32)}
+.btn.ghost{background:transparent;color:#e6f1f4;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.2);padding-top:18px}
+.hero-stats div b{display:block;font-size:1.4rem;color:var(--accent-2)}
+.hero-stats div span{font-size:.82rem;color:#c8dde3}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{margin:0 0 12px;color:#fff;font-size:1.05rem}
+.hero-card ul{margin:0;padding-left:18px;color:#d7e6ea;font-size:.92rem}
+.hero-card li{margin-bottom:6px}
+
+/* 通用区块 */
+section{padding:62px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head .kicker{color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase}
+.sec-head h2{margin:6px 0 10px;color:var(--brand)}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* 概览 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2d8}
+.card h3{margin:0 0 8px;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-dot{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e2eef1,#f8e6d3);color:var(--brand-2);font-weight:800;margin-bottom:12px;
+}
+
+/* 作品筛选 */
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.search{
+  flex:1 1 240px;display:flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:8px 14px;
+}
+.search input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 15px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeaed}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(18,49,62,.82);color:#fff;
+  font-size:.76rem;padding:4px 10px;border-radius:999px;
+}
+.work-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-body h3{margin:0;color:var(--brand);font-size:1.02rem}
+.work-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:5px 12px;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--brand)}
+.like-btn.liked{background:#fdf1e3;border-color:var(--accent);color:#a96617;font-weight:600}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.84rem;
+  color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.saved{background:#e6f0f3;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;padding:36px;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 团队 */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.member:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.member img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.member-info{padding:16px}
+.member-info h3{margin:0 0 4px;font-size:1rem;color:var(--brand)}
+.member-info .role{color:var(--accent);font-size:.82rem;font-weight:600;margin-bottom:8px;display:block}
+.member-info p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.member button{
+  margin-top:12px;width:100%;background:#eef5f7;border:1px solid var(--line);border-radius:9px;
+  padding:8px;color:var(--brand-2);font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.member button:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 服务 */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc-item{
+  display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  transition:border-color .25s,box-shadow .25s;
+}
+.svc-item:hover{border-color:#bcd2d8;box-shadow:var(--shadow)}
+.svc-num{
+  flex:0 0 auto;width:44px;height:44px;border-radius:12px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-weight:800;
+}
+.svc-item h3{margin:0 0 6px;color:var(--brand);font-size:1rem}
+.svc-item p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 资讯 */
+.news-layout{display:grid;grid-template-columns:1.6fr .9fr;gap:26px}
+.news-main{display:grid;gap:18px}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  transition:box-shadow .25s,border-color .25s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#bcd2d8}
+.article .meta{font-size:.8rem;color:var(--ink-2);display:flex;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.article h3{margin:0 0 8px;color:var(--brand);font-size:1.05rem}
+.article p{margin:0;color:var(--ink-2);font-size:.93rem}
+.article .more{
+  margin-top:12px;display:inline-block;font-size:.86rem;font-weight:600;color:var(--brand-2);
+  background:none;border:0;padding:0;cursor:pointer;
+}
+.article .more:hover{color:var(--accent)}
+.article .full{display:none;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.article.open .full{display:block}
+.side{
+  background:linear-gradient(160deg,var(--brand),var(--brand-2));color:#dfeaee;border-radius:var(--radius);padding:24px;
+}
+.side h3{color:#fff;margin:0 0 12px;font-size:1.05rem}
+.side ul{margin:0;padding:0;list-style:none}
+.side li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:.9rem}
+.side li:last-child{border:0}
+.side li span{display:block;color:var(--accent-2);font-size:.78rem}
+.side .hint{font-size:.85rem;color:#bcd6dd;margin:14px 0 0}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:#a9c6ce;box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:16px 20px;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:700;transition:transform .25s}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+.faq .ans{padding:0 20px 18px;color:var(--ink-2);font-size:.93rem}
+.faq .ans p{margin:0}
+
+/* 联系 & 表单 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.form{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.88rem;color:var(--ink-2);margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.94rem;
+  font-family:inherit;color:var(--ink);background:#fbfdfd;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:0;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,77,95,.14);
+}
+.field textarea{min-height:96px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--ink-2);margin-top:10px}
+.msg{display:none;margin-top:14px;background:#e8f3f5;border:1px solid #b6d5dc;color:var(--brand);padding:12px 14px;border-radius:10px;font-size:.9rem}
+.msg.show{display:block}
+.contact-info{
+  background:linear-gradient(160deg,var(--brand),var(--brand-2));color:#dcebee;border-radius:var(--radius);padding:24px;
+}
+.contact-info h3{color:#fff;margin:0 0 14px}
+.contact-info dl{margin:0;display:grid;gap:12px}
+.contact-info dt{font-size:.78rem;color:var(--accent-2);letter-spacing:.08em}
+.contact-info dd{margin:2px 0 0;font-size:.94rem}
+
+/* 页脚 */
+footer.site{background:#0e2833;color:#b9ccd2;padding:46px 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:26px}
+footer.site h4{color:#fff;margin:0 0 12px;font-size:.98rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer.site a{color:#b9ccd2}
+footer.site a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:16px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8ea6ad}
+.foot-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.foot-actions button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#dcebee;
+  border-radius:9px;padding:8px 14px;font-size:.84rem;cursor:pointer;transition:all .2s;
+}
+.foot-actions button:hover{background:rgba(228,161,91,.24);border-color:var(--accent);color:#fff}
+
+/* 浮层 & toast */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  display:none;place-items:center;box-shadow:0 8px 22px rgba(18,49,62,.32);z-index:80;
+  transition:background .2s,transform .2s;
+}
+.totop:hover{background:var(--accent);color:#2a1a06;transform:translateY(-3px)}
+.totop.show{display:grid}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:12px 22px;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:120;box-shadow:0 10px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,28,35,.62);display:none;z-index:130;
+  place-items:center;padding:20px;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.34);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{margin:0 0 12px;color:var(--brand)}
+.modal-box p{margin:0 0 16px;color:var(--ink-2);font-size:.94rem}
+.modal-box .close{
+  float:right;background:#eef5f7;border:1px solid var(--line);border-radius:9px;
+  width:34px;height:34px;cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal-box .close:hover{background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:48px 0 54px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .news-layout{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  section{padding:50px 0}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:8px 5vw 14px;display:none;box-shadow:0 14px 26px rgba(18,49,62,.14);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:11px 10px;border-bottom:1px solid #eef3f4}
+  .nav{position:relative}
+  .grid-3,.team-grid,.svc{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .works{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  section{padding:42px 0}
+  .foot-grid{grid-template-columns:1fr}
+  .article{padding:18px}
+}
+@media (max-width:480px){
+  .btnrow .btn{width:100%;text-align:center}
+  .hero-stats div{flex:1 1 40%}
+  .totop{right:12px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>四铟虎影视 · 品牌官方网站</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="四铟虎影视首页">
+      <span class="mark" aria-hidden="true">四铟</span>
+      四铟虎影视
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+    <ul class="menu" id="menu">
+      <li><a href="#about" class="active">品牌概览</a></li>
+      <li><a href="#works">作品片单</a></li>
+      <li><a href="#team">创作团队</a></li>
+      <li><a href="#service">放映与服务</a></li>
+      <li><a href="#news">官方资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">合作联系</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="tag">影像品牌 · 内容出品 · 长期放映</span>
+        <h1>四铟虎影视：把故事画面做实的中文影像品牌</h1>
+        <p class="lead">四铟虎影视专注中短篇影像与纪录内容，从剧本打磨、拍摄执行到后期调色全流程自主完成。我们相信，好的画面不靠堆砌，而靠对光线、节奏与人物情绪的准确判断。四铟虎影视以稳定的出品节奏，为观众留下值得反复观看的作品。</p>
+        <div class="btnrow">
+          <a class="btn primary" href="#works">查看四铟虎影视作品</a>
+          <a class="btn ghost" href="#contact">商务与合作咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86+</b><span>已上线作品</span></div>
+          <div><b>12</b><span>合作拍摄城市</span></div>
+          <div><b>7年</b><span>持续内容更新</span></div>
+          <div><b>24小时</b><span>影迷答疑响应</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌要点">
+        <h3>四铟虎影视的三个坚持</h3>
+        <ul>
+          <li>坚持剧本先行，每部作品保留完整文字台本。</li>
+          <li>坚持实景拍摄，减少不必要的数字替代。</li>
+          <li>坚持分级归档，方便观众按主题与年份检索。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">About SiYinHu Film</div>
+        <h2>四铟虎影视在做什么</h2>
+        <p>四铟虎影视成立于城市影像工作室起步的阶段，最初以短片与人物记录为主，后来逐步扩展到系列纪录、品牌影像与放映活动。四铟虎影视的团队规模不大，但每一位成员都参与过从前期到交付的完整流程，这让我们对质量有更直接的把握。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">壹</div>
+          <h3>内容出品</h3>
+          <p>四铟虎影视每年策划并上线一批主题作品，涵盖城市纪实、人物访谈、生活观察三类。选题不追热词，而是从真实的观察出发，让作品在半年之后依然值得回看。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">贰</div>
+          <h3>影像制作</h3>
+          <p>从分镜脚本、勘景、现场执行到调色混音，四铟虎影视提供完整制作链路。团队习惯在拍摄前完成光线与构图推演，减少现场反复试错，保证交付节奏稳定。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">叁</div>
+          <h3>放映与会员</h3>
+          <p>四铟虎影视定期组织小型放映与线上首映，会员可提前观看新作并参与幕后讲解。放映活动强调交流而非单向输出，观众的问题往往会成为下一部作品的起点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品片单 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Works</div>
+        <h2>四铟虎影视作品片单</h2>
+        <p>以下是四铟虎影视近三年上线的部分作品，支持按主题标签筛选与关键词搜索。点击卡片右侧的按键可以记录你的偏好，数据仅保存在本地浏览器。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search">
+          <label for="workSearch" style="font-size:.85rem;color:#5b737c">搜索</label>
+          <input id="workSearch" type="search" placeholder="输入作品名或主题关键词" aria-describedby="searchTip">
+        </div>
+        <div class="chips" role="group" aria-label="作品标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="纪录">纪录</button>
+          <button class="chip" data-tag="人物">人物</button>
+          <button class="chip" data-tag="城市">城市</button>
+          <button class="chip" data-tag="实验">实验</button>
+        </div>
+      </div>
+      <p id="searchTip" style="font-size:.85rem;color:#5b737c;margin:-10px 0 18px">当前显示 <strong id="count">6</strong> 部作品。</p>
+
+      <div class="works" id="workList">
+        <article class="work" data-tag="纪录" data-title="潮汐线 纪录 海岸">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视纪录作品《潮汐线》中的海岸晨光场景" loading="lazy">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>潮汐线</h3>
+            <p>跟随三位海岸观察者一年的记录，呈现潮间带微小的变化如何影响渔村日常。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>128</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="人物" data-title="修表匠 人物 手艺">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视人物作品《修表匠》中工作台与齿轮特写" loading="lazy">
+            <span class="badge">人物</span>
+          </div>
+          <div class="work-body">
+            <h3>修表匠</h3>
+            <p>一间老店、一位师傅、三十年的零件盒。四铟虎影视用静默的镜头记录手艺人的时间观。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>96</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="城市" data-title="夜班车 城市 通勤">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视城市作品《夜班车》中的夜间街道与车灯" loading="lazy">
+            <span class="badge">城市</span>
+          </div>
+          <div class="work-body">
+            <h3>夜班车</h3>
+            <p>以末班公交为线索，串起清洁工、护士与夜宵店主的城市夜图景。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>174</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="实验" data-title="白噪 实验 声音">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视实验作品《白噪》中的声音采集设备画面" loading="lazy">
+            <span class="badge">实验</span>
+          </div>
+          <div class="work-body">
+            <h3>白噪</h3>
+            <p>一部以环境声音为主角的实验短片，尝试用噪声层次替代对白推进叙事。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>63</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="纪录" data-title="巷口 纪录 社区">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视纪录作品《巷口》中的老社区街道与行人" loading="lazy">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="work-body">
+            <h3>巷口</h3>
+            <p>一个老社区的十年对照，四铟虎影视以固定机位记录门牌、树影与人情的更替。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>142</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="人物" data-title="灯塔守夜 人物 海岛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=60" alt="四铟虎影视人物作品《灯塔守夜》中的海岛灯塔与黄昏" loading="lazy">
+            <span class="badge">人物</span>
+          </div>
+          <div class="work-body">
+            <h3>灯塔守夜</h3>
+            <p>海岛灯塔管理员的半年记录，讲述孤独如何被日常事务温柔地消化。</p>
+            <div class="work-foot">
+              <button class="like-btn" data-like="0">♡ <span>109</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>没有找到匹配的四铟虎影视作品，试试更短的关键词或切换标签。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Team</div>
+        <h2>四铟虎影视创作团队</h2>
+        <p>四铟虎影视采用小核心加项目制的协作方式。核心成员负责选题、导演与后期统筹，项目期间再邀请摄影、美术与声音伙伴加入，保证每部作品都有稳定的品质底色。</p>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=60" alt="四铟虎影视导演林砚清的肖像照片" loading="lazy">
+          <div class="member-info">
+            <h3>林砚清</h3>
+            <span class="role">导演 / 编剧</span>
+            <p>负责四铟虎影视的选题与剧本，偏好从小人物日常中提取结构。</p>
+            <button class="author-btn" data-name="林砚清" data-bio="林砚清，四铟虎影视联合创始人、导演。代表作品《修表匠》《夜班车》，擅长在有限场景里完成情绪推进。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=60" alt="四铟虎影视摄影指导陈慕白的肖像照片" loading="lazy">
+          <div class="member-info">
+            <h3>陈慕白</h3>
+            <span class="role">摄影指导</span>
+            <p>专注自然光与手持长镜，强调画面留白与空间关系的准确。</p>
+            <button class="author-btn" data-name="陈慕白" data-bio="陈慕白，四铟虎影视摄影指导。负责《潮汐线》《巷口》的影像设计，主张“先看清空间，再决定机位”。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=60" alt="四铟虎影视声音设计苏岸的肖像照片" loading="lazy">
+          <div class="member-info">
+            <h3>苏岸</h3>
+            <span class="role">声音设计</span>
+            <p>负责环境声采集与混音，认为声音是观众进入画面的第一道门。</p>
+            <button class="author-btn" data-name="苏岸" data-bio="苏岸，四铟虎影视声音设计。主导实验短片《白噪》的声音结构设计，长期从事城市环境声档案整理。">查看简介</button>
+          </div>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=60" alt="四铟虎影视制片统筹周知夏的肖像照片" loading="lazy">
+          <div class="member-info">
+            <h3>周知夏</h3>
+            <span class="role">制片统筹</span>
+            <p>把控四铟虎影视项目节奏与预算，让创作与交付保持平衡。</p>
+            <button class="author-btn" data-name="周知夏" data-bio="周知夏，四铟虎影视制片统筹。负责外景协调、拍摄排期与放映活动执行，累计统筹项目四十余个。">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Service</div>
+        <h2>四铟虎影视放映与会员服务</h2>
+        <p>四铟虎影视不仅做内容，也经营观看本身。我们提供线下小型放映、线上首映与会员专区三种方式，让作品与观众之间的连接更直接。</p>
+      </div>
+      <div class="svc">
+        <div class="svc-item">
+          <div class="svc-num" aria-hidden="true">01</div>
+          <div>
+            <h3>线下小型放映</h3>
+            <p>每季度在合作空间举办一次主题放映，单场控制在四十人以内。放映后安排主创答疑，观众可以就拍摄细节与选题思路进行交流。四铟虎影视会在活动前一周公布片单与报名方式。</p>
+          </div>
+        </div>
+        <div class="svc-item">
+          <div class="svc-num" aria-hidden="true">02</div>
+          <div>
+            <h3>线上首映</h3>
+            <p>新作上线前举行线上首映，提供带解说轨的版本，逐段介绍拍摄背景与镜头取舍。观众可在评论区提问，四铟虎影视团队会在直播中挑选回应，形成一次完整的创作复盘。</p>
+          </div>
+        </div>
+        <div class="svc-item">
+          <div class="svc-num" aria-hidden="true">03</div>
+          <div>
+            <h3>会员专区</h3>
+            <p>会员可浏览四铟虎影视全部作品的完整片单、幕后花絮与台本摘录，并优先获得放映名额。会员内容按季度更新，历史资料长期保留，方便回看与检索。</p>
+          </div>
+        </div>
+        <div class="svc-item">
+          <div class="svc-num" aria-hidden="true">04</div>
+          <div>
+            <h3>品牌影像合作</h3>
+            <p>四铟虎影视为文化与生活方式品牌提供定制影像制作，从内容策划到成片交付全流程把控。合作前会进行选题对齐，确保品牌表达与影像语言一致，不使用生硬的广告式植入。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">News</div>
+        <h2>四铟虎影视官方资讯</h2>
+        <p>四铟虎影视的更新动态、放映计划与创作手记都在这里发布。以下内容按时间倒序排列，点击“展开全文”可查看完整说明。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-main">
+          <article class="article">
+            <div class="meta"><span>2026年12月1日</span><span>放映计划</span></div>
+            <h3>四铟虎影视冬季放映周定档，六部作品一次看完</h3>
+            <p>冬季放映周将于本月中旬开启，四铟虎影视精选六部纪录与人物作品，搭配两次主创对谈。这是本年度规模最大的一次线下活动，报名名额有限。</p>
+            <button class="more" type="button">展开全文</button>
+            <div class="full">本次放映周将采用“双片连映”形式，每场先放映一部纪录作品，再以人物类作品收尾，中间安排十五分钟休息。四铟虎影视团队表示，这样做可以让观众在同一场次里感受不同节奏的镜头语言。现场将提供作品台本摘录卡，供观众在放映后进行对照讨论。</div>
+          </article>
+          <article class="article">
+            <div class="meta"><span>2026年11月18日</span><span>创作手记</span></div>
+            <h3>《灯塔守夜》幕后：如何在半年里只拍一个机位</h3>
+            <p>《灯塔守夜》的拍摄周期跨越两个季节，四铟虎影视选择固定机位记录，把变化留给光线与人物动作本身。手记中记录了这次克制拍摄的具体方法。</p>
+            <button class="more" type="button">展开全文</button>
+            <div class="full">固定机位并不意味着放弃调度。四铟虎影视在前期确定了三个有效构图，分别对应清晨、午后与黄昏，拍摄时只在这些构图之间切换。这样做的代价是素材利用率下降，但换来的是时间感的连贯。声音方面，团队采集了灯塔机械运转的完整一圈，作为全片的时间底层。</div>
+          </article>
+          <article class="article">
+            <div class="meta"><span>2026年10月30日</span><span>片单更新</span></div>
+            <h3>四铟虎影视片单新增“城市观察”专题入口</h3>
+            <p>为方便观众按主题查找作品，四铟虎影视官网新增城市观察专题入口，汇总《夜班车》《巷口》及后续同类作品，并补充拍摄城市与拍摄年份信息。</p>
+            <button class="more" type="button">展开全文</button>
+            <div class="full">专题入口同时支持按拍摄年份筛选。四铟虎影视表示，未来所有涉及城市主题的新作都会自动归入该专题，并在片单页保留原始系列分类。这一调整不改变已有作品的编号与推荐顺序，仅增加一层检索路径。</div>
+          </article>
+        </div>
+        <aside class="side" aria-label="近期动态">
+          <h3>近期动态</h3>
+          <ul>
+            <li><span>2026年12月</span>冬季放映周报名开启</li>
+            <li><span>2026年11月</span>《白噪》声音档案上线</li>
+            <li><span>2026年10月</span>品牌影像合作季启动</li>
+            <li><span>2026年9月</span>会员专区块幕后花絮更新</li>
+          </ul>
+          <p class="hint">想第一时间了解四铟虎影视动态？可在合作联系区留下邮箱，我们会按月发送简报。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于四铟虎影视的常见问题</h2>
+        <p>以下问题整理自观众与合作伙伴的日常咨询，点击标题即可查看回答。若仍有疑问，可在页面底部的合作联系区提交表单。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>四铟虎影视的作品在哪里可以观看？</summary>
+          <div class="ans"><p>四铟虎影视的作品主要分布在官网会员专区与合作放映空间中。部分纪录短片会在官方账号做限时公开，具体时间以资讯栏目发布为准。</p></div>
+        </details>
+        <details>
+          <summary>如何参加四铟虎影视的线下放映？</summary>
+          <div class="ans"><p>每场放映前一周会在资讯栏目公布片单与报名入口。名额有限，按报名先后确认。现场不设座位号，提前到场可自行选择位置。</p></div>
+        </details>
+        <details>
+          <summary>四铟虎影视接受外部选题投稿吗？</summary>
+          <div class="ans"><p>接受。我们关注真实、具体、有观察价值的选题。投稿时请说明拍摄对象、可行性与大致周期，团队会在一周内给出初步反馈。</p></div>
+        </details>
+        <details>
+          <summary>会员内容会长期保留吗？</summary>
+          <div class="ans"><p>是的。四铟虎影视的会员专区遵循“只增不减”的资料归档原则，已上线的片单、花絮与台本摘录会长期保留，并按季度补充新内容。</p></div>
+        </details>
+        <details>
+          <summary>品牌合作如何开始沟通？</summary>
+          <div class="ans"><p>可通过合作联系区的表单提交项目背景、目标与时间安排。四铟虎影视团队会先判断选题是否匹配，再安排一次线上沟通，确认后再进入方案阶段。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Contact</div>
+        <h2>与四铟虎影视取得联系</h2>
+        <p>无论是放映合作、品牌影像咨询还是选题投稿，都可以通过以下方式联系我们。工作时间内提交的表单，四铟虎影视会在一个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cname">称呼</label>
+            <input id="cname" name="cname" type="text" placeholder="请输入您的姓名或机构名称" required>
+          </div>
+          <div class="field">
+            <label for="cmail">联系邮箱</label>
+            <input id="cmail" name="cmail" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="field">
+            <label for="ctype">事由</label>
+            <select id="ctype" name="ctype">
+              <option>放映与活动合作</option>
+              <option>品牌影像合作</option>
+              <option>选题投稿</option>
+              <option>会员与内容咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmsg">补充说明</label>
+            <textarea id="cmsg" name="cmsg" placeholder="请简述项目背景、时间安排或希望了解的内容"></textarea>
+          </div>
+          <button class="btn primary" type="submit">提交信息</button>
+          <p class="form-note">提交即表示您同意四铟虎影视团队就本次咨询与您联系，信息不会用于其他用途。</p>
+          <div class="msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+        <aside class="contact-info">
+          <h3>联系方式</h3>
+          <dl>
+            <dt>合作邮箱</dt>
+            <dd>hello@siyinhufilm.example</dd>
+            <dt>会员与放映咨询</dt>
+            <dd>support@siyinhufilm.example</dd>
+            <dt>工作时间</dt>
+            <dd>周一至周五 10:00 — 18:00</dd>
+            <dt>内容更新</dt>
+            <dd>每月 1 日发布当月简报</dd>
+            <dt>办公室</dt>
+            <dd>城市影像创作空间 · 预约到访</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>四铟虎影视</h4>
+        <p style="margin:0;color:#9fb8bf">四铟虎影视，中文影像品牌，专注纪录、人物与城市观察类内容，坚持剧本先行、实景拍摄与分级归档。</p>
+        <div class="foot-actions">
+          <button type="button" id="copyLink">复制本页链接</button>
+          <button type="button" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌概览</a></li>
+          <li><a href="#works">四铟虎影视作品</a></li>
+          <li><a href="#team">创作团队</a></li>
+          <li><a href="#service">放映与会员</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">官方资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与订阅</h4>
+        <ul>
+          <li><a href="#contact">按月接收四铟虎影视简报</a></li>
+          <li><a href="#contact">申请放映合作</a></li>
+          <li><a href="#contact">提交选题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 四铟虎影视 · 保留所有权利</span>
+      <span>本站为四铟虎影视品牌官方信息页面</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">成员简介</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮（滚动联动） */
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 返回顶部按钮 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workList .work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var countEl = document.getElementById('count');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var tagOk = activeTag === 'all' || w.dataset.tag === activeTag;
+      var text = (w.dataset.title + ' ' + w.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      w.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    countEl.textContent = shown;
+    emptyState.hidden = shown !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '作品已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.querySelectorAll('.author-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      openModal(b.dataset.name, b.dataset.bio);
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.article .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var open = art.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '四铟虎影视', text: '四铟虎影视品牌官网，查看片单与放映计划', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已调起分享');
+      }, function(){ /* 用户取消 */ });
+    } else {
+      showToast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var mail = document.getElementById('cmail').value.trim();
+    if(!name){
+      formMsg.textContent = '请先填写称呼，方便我们回复。';
+      formMsg.classList.add('show');
+      document.getElementById('cname').focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      formMsg.classList.add('show');
+      document.getElementById('cmail').focus();
+      return;
+    }
+    formMsg.textContent = '已收到您的信息，四铟虎影视将在工作时间内与您联系。';
+    formMsg.classList.add('show');
+    form.reset();
+    showToast('信息提交成功');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://siyinhufilm.example/#organization",
+      "name": "四铟虎影视",
+      "alternateName": "四铟虎影视官网",
+      "description": "四铟虎影视是中文影像品牌，专注纪录、人物与城市观察类内容，提供作品片单、放映活动与会员服务。",
+      "url": "https://siyinhufilm.example/",
+      "email": "hello@siyinhufilm.example",
+      "foundingDate": "2019",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://siyinhufilm.example/#website",
+      "url": "https://siyinhufilm.example/",
+      "name": "四铟虎影视",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://siyinhufilm.example/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "四铟虎影视的作品在哪里可以观看？",
+          "acceptedAnswer": { "@type": "Answer", "text": "四铟虎影视的作品主要分布在官网会员专区与合作放映空间中，部分纪录短片会在官方账号做限时公开。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何参加四铟虎影视的线下放映？",
+          "acceptedAnswer": { "@type": "Answer", "text": "每场放映前一周会在资讯栏目公布片单与报名入口，名额有限，按报名先后确认。" }
+        },
+        {
+          "@type": "Question",
+          "name": "四铟虎影视接受外部选题投稿吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "接受。我们关注真实、具体、有观察价值的选题，投稿时请说明拍摄对象、可行性与大致周期。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
