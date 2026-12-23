@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mrds17fum每日大赛_赛程报名与积分规则_mrds17fum赛事资讯站</title>
+<meta name="description" content="mrds17fum每日大赛官方资讯站，详解每日赛程、报名方式、积分排名与奖励机制，提供全部可查的赛事动态与玩家数据。">
+<meta name="keywords" content="mrds17fum每日大赛,每日大赛报名,每日大赛赛程,每日大赛积分,赛事资讯">
+<meta name="author" content="mrds17fum每日大赛">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="mrds17fum每日大赛_赛程报名与积分规则_mrds17fum赛事资讯站">
+<meta property="og:description" content="mrds17fum每日大赛官方资讯站，详解每日赛程、报名方式、积分排名与奖励机制。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.mrds17fum-daily.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "mrds17fum每日大赛",
+  "url": "https://www.mrds17fum-daily.example/",
+  "inLanguage": "zh-CN",
+  "description": "mrds17fum每日大赛官方资讯站，提供赛程、报名、积分排名与奖励规则等完整信息。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mrds17fum-daily.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "mrds17fum每日大赛组委会",
+  "url": "https://www.mrds17fum-daily.example/",
+  "foundingDate": "2022-03-01",
+  "areaServed": "中国大陆",
+  "slogan": "每天一场，人人可参与"
+}
+</script>
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#16379c;
+  --brand-soft:#e8eeff;
+  --accent:#0f9b8e;
+  --accent-soft:#e2f7f4;
+  --ink:#141b2d;
+  --ink-soft:#41506b;
+  --line:#dde3ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,38,80,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand-soft);color:var(--brand-dark);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--ink);
+  color:#cfd8ea;
+  font-size:.82rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding:.45rem 0;}
+.topbar strong{color:#fff;}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+nav.main-nav{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:.35rem;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:.4rem .7rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+nav.main-nav a.is-active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.search-box{display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;
+  font-size:.9rem;width:170px;background:#fff;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);width:210px;}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-tip{font-size:.8rem;color:var(--accent);width:100%;display:none;}
+.search-tip.show{display:block;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 380px at 88% -10%, rgba(15,155,142,.22), transparent 60%),
+    linear-gradient(160deg,#eef3ff 0%,#f6f8fd 55%,#eefaf8 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);
+  line-height:1.35;margin:.2rem 0 1rem;letter-spacing:.4px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.08rem);color:var(--ink-soft);margin:0 0 1.4rem;max-width:56ch;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+.badge{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  font-size:.8rem;padding:.22rem .75rem;border-radius:999px;
+}
+.badge.hot{background:var(--accent-soft);border-color:#bdeae4;color:#0a6b62;}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c8d6f7;}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow);border:1px solid #fff;
+}
+.hero-card{
+  position:absolute;left:-18px;bottom:-22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem 1rem;box-shadow:var(--shadow);font-size:.85rem;
+  color:var(--ink-soft);max-width:210px;
+}
+.hero-card b{display:block;font-size:1.25rem;color:var(--brand);}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;transition:.25s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c8d6f7;}
+.stat b{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--brand);line-height:1.3;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 通用 section */
+section.block{padding:3.4rem 0;}
+section.block:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:74ch;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .7rem;letter-spacing:.3px;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+
+/* 卡片 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:.25s;display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d6f7;}
+.card h3{font-size:1.05rem;margin:0;color:var(--ink);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .tagline{
+  font-size:.78rem;color:var(--brand);background:var(--brand-soft);
+  padding:.12rem .6rem;border-radius:999px;align-self:flex-start;
+}
+.card-media{border-radius:10px;overflow:hidden;background:#eef2fa;}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:.4s;}
+.card:hover .card-media img{transform:scale(1.04);}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-hint{display:none;color:#8a94a8;font-size:.9rem;padding:1rem 0;}
+.empty-hint.show{display:block;}
+
+/* 赛程时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(#c8d6f7,var(--accent));
+}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1.02rem;margin:0 0 .25rem;}
+.timeline .time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.4px;}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 排行表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#f2f5fc;color:var(--ink-soft);font-weight:600;font-size:.85rem;letter-spacing:.4px;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#f8faff;}
+.rank{font-weight:800;color:var(--brand);}
+.score{font-weight:700;color:var(--accent);}
+
+/* 互动条 */
+.interact-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-top:1.2rem;padding-top:1.1rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.mini-btn.liked{background:#ffe9ef;border-color:#f7b6c8;color:#c2185b;}
+.mini-btn.saved{background:var(--accent-soft);border-color:#a9e2da;color:#0a6b62;}
+
+/* 评论 */
+.comment-panel{
+  margin-top:1.1rem;border:1px solid var(--line);border-radius:12px;padding:1rem;
+  background:#fbfcff;display:none;
+}
+.comment-panel.open{display:block;}
+.comment{font-size:.9rem;color:var(--ink-soft);padding:.55rem 0;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;}
+.comment b{color:var(--ink);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8faff;}
+.faq-q .ico{color:var(--brand);font-weight:700;transition:.25s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 投稿/CTA */
+.cta-panel{
+  background:linear-gradient(135deg,var(--brand) 0%,#2a63e0 45%,var(--accent) 130%);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta-panel h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.75rem);}
+.cta-panel p{margin:0 0 1.2rem;color:rgba(255,255,255,.9);font-size:.95rem;}
+.cta-panel .btn-ghost{background:rgba(255,255,255,.95);color:var(--brand-dark);border-color:transparent;}
+.cta-panel .btn-ghost:hover{background:#fff;}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,44,.55);display:none;
+  align-items:center;justify-content:center;z-index:120;padding:1.2rem;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(10,20,50,.28);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 1rem;}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin:.6rem 0 .25rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;z-index:100;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* 页脚 */
+footer.site-foot{background:var(--ink);color:#c3cde0;padding:3rem 0 1.6rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site-foot h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+footer.site-foot p{font-size:.88rem;line-height:1.8;margin:0;color:#a9b6cd;}
+footer.site-foot a{color:#c3cde0;font-size:.88rem;}
+footer.site-foot a:hover{color:#fff;}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8f9db8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-card{position:static;margin-top:.9rem;max-width:none;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .cta-panel{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    flex-direction:column;align-items:stretch;width:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    border-top:0 solid var(--line);
+  }
+  nav.main-nav.open{max-height:420px;border-top:1px solid var(--line);padding:.6rem 0;}
+  nav.main-nav a{padding:.62rem .8rem;}
+  .search-box{width:100%;}
+  .search-box input{flex:1;width:auto;}
+  .search-box input:focus{width:auto;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  section.block{padding:2.4rem 0;}
+  .cta-panel{padding:1.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .wrap{font-size:.75rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>今日赛程已更新：第 <strong>748</strong> 期 · 报名通道 <strong>持续开放</strong></span>
+    <span>2026 年 12 月 3 日 · 每日 20:00 开赛</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="#top" class="logo" aria-label="mrds17fum每日大赛 首页">
+      <span class="dot" aria-hidden="true">M</span>
+      mrds17fum每日大赛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="is-active">赛事概览</a>
+      <a href="#schedule">每日赛程</a>
+      <a href="#rules">赛制规则</a>
+      <a href="#rank">积分排行</a>
+      <a href="#news">赛事资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">报名入口</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索赛事资讯" aria-label="搜索赛事资讯">
+      <button type="button" id="searchBtn">搜索</button>
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="badge hot">每日开赛</span>
+            <span class="badge">零门槛报名</span>
+            <span class="badge">实时积分</span>
+          </div>
+          <h1>mrds17fum每日大赛：<em>每天一场</em>，让每一次参与都被记录</h1>
+          <p class="lead">mrds17fum每日大赛以“日赛日结”的方式串联起赛程、报名、对局与排名，帮助参与者用最轻的节奏获得持续反馈。本页汇总每日大赛的完整赛程安排、积分换算口径、奖励发放说明与常见疑问，所有变化均以站内公示为准。</p>
+          <div class="btn-row">
+            <a href="#join" class="btn btn-primary">查看报名入口</a>
+            <a href="#schedule" class="btn btn-ghost">今日赛程安排</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="mrds17fum每日大赛夜间赛程公示与参赛者准备画面" width="900" height="600" loading="eager">
+          <div class="hero-card">
+            <b>748 期</b>
+            已连续开赛天数，无休赛安排
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="mrds17fum每日大赛关键数据">
+        <div class="stat"><b>20:00</b><span>每日统一开赛时间</span></div>
+        <div class="stat"><b>3 档</b><span>难度分组，按能力匹配</span></div>
+        <div class="stat"><b>24h</b><span>当日结算与积分入账周期</span></div>
+        <div class="stat"><b>5.1 万</b><span>累计参赛人次（示例数据）</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事概览 -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the Daily</span>
+        <h2>mrds17fum每日大赛是什么</h2>
+        <p>每日大赛不是一次性活动，而是一套按天运转的赛制系统。参与者只需要在当天截止时间前完成报名确认，即可进入当晚的赛程池，与其他报名者按分组同场推进。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">机制</span>
+          <h3>日赛节奏，稳定可预期</h3>
+          <p>每日大赛采用固定节奏：18:30 报名截止，20:00 开赛，22:30 结束记录，次日 10:00 前完成积分结算。稳定的时间点让参与者可以把每日大赛安排进长期的作息里，而不必反复确认时间变动。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">分组</span>
+          <h3>能力分组，减少错配</h3>
+          <p>mrds17fum每日大赛设置入门组、进阶组与挑战组三档。系统会依据近 14 天的历史积分给出建议分组，参与者也可以手动调整，但调整后需等待一天生效，以保证同组竞争的公平性。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">透明</span>
+          <h3>规则公开，数据可查</h3>
+          <p>每期每日大赛结束后，排名、有效对局数、积分变动明细都会在积分排行中公示。任何一次分数变化都能追溯到具体场次，参与者对结果有疑问时，可依据公示数据提交复核申请。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 每日赛程 -->
+  <section class="block" id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>mrds17fum每日大赛今日赛程与时间节点</h2>
+        <p>以下为第 748 期每日大赛的标准时间轴。遇到系统维护或节假日特别场次，组委会会在赛前 24 小时通过赛事资讯栏目发布调整通知。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <div class="time">10:00 · 赛程发布</div>
+          <h3>当期分组与场次开放</h3>
+          <p>系统开放当日报名入口，同时公布三个分组的场次数量与匹配规则。此时可见的排名仅为历史数据，不参与当日结算。</p>
+        </li>
+        <li>
+          <div class="time">14:00 · 报名确认</div>
+          <h3>确认参赛意向并锁定分组</h3>
+          <p>参与者需在此时间前完成报名确认。已确认但无法参与的，可在 18:00 前取消，取消不影响当期积分，但会减少一次有效出勤记录。</p>
+        </li>
+        <li>
+          <div class="time">18:30 · 报名截止</div>
+          <h3>分组锁定与对手匹配</h3>
+          <p>每日大赛在 18:30 关闭报名通道，随后进入约 20 分钟的匹配计算，期间新增报名与分组修改均不再受理。</p>
+        </li>
+        <li>
+          <div class="time">20:00 · 正式开赛</div>
+          <h3>三档分组同步开始</h3>
+          <p>入门组采用短场次轮转，进阶组采用标准场次，挑战组为长场次。开赛后 15 分钟仍未进入状态记录的参与者视为当次缺席。</p>
+        </li>
+        <li>
+          <div class="time">22:30 · 数据封存</div>
+          <h3>当日对局数据停止写入</h3>
+          <p>22:30 之后的对局不计入当期每日大赛排名。封存后系统会在次日 10:00 前完成积分换算与奖励发放。</p>
+        </li>
+      </ol>
+
+      <div class="interact-bar">
+        <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 觉得很实用 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏赛程</button>
+        <button class="mini-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="mini-btn" id="shareBtn" type="button">📤 分享赛程</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛制规则 -->
+  <section class="block" id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Rules</span>
+        <h2>每日大赛积分换算与分组规则说明</h2>
+        <p>mrds17fum每日大赛的积分体系由“基础分 + 表现分 + 连胜加成”三部分组成。理解换算方式，能帮助参与者更合理地选择分组与安排参赛频率。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>基础分：完成即得</h3>
+          <p>每位参与者完成当期每日大赛的有效记录后，即可获得固定的基础分。基础分不随名次浮动，只与是否完成有效出勤有关，因此它是长期积累中最稳定的部分。</p>
+        </article>
+        <article class="card">
+          <h3>表现分：按名次区间换算</h3>
+          <p>表现分按同组内的名次区间分档换算。以进阶组为例，前 10% 拿到最高档，接下来 30% 拿到次高档，其余完成者拿到基础表现档。分档区间在赛前随赛程一同公示。</p>
+        </article>
+        <article class="card">
+          <h3>连胜加成：连续参赛的激励</h3>
+          <p>连续完成每日大赛的有效出勤会触发连胜加成，加成比例按连续天数分段递增，但设有上限。中途缺席一次将重置连胜计数，因此长期稳定参与比短期冲刺更有价值。</p>
+        </article>
+        <article class="card">
+          <h3>复核与申诉：48 小时内有效</h3>
+          <p>若对当期积分换算有疑问，可在结果公示后 48 小时内提交复核。复核以系统封存的原始数据为准，人工复核结论会在三个工作日内反馈，并同步更新公示数据。</p>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.8rem;">
+        <table>
+          <caption style="padding:.9rem 1rem;text-align:left;color:var(--ink-soft);font-size:.88rem;">mrds17fum每日大赛三档分组对照表</caption>
+          <thead>
+            <tr><th scope="col">分组</th><th scope="col">适合人群</th><th scope="col">单场时长</th><th scope="col">积分系数</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>入门组</td><td>首次参与或积分低于 800</td><td>约 25 分钟</td><td>0.8</td></tr>
+            <tr><td>进阶组</td><td>积分 800–2400 的稳定参与者</td><td>约 45 分钟</td><td>1.0</td></tr>
+            <tr><td>挑战组</td><td>积分 2400 以上或主动申请</td><td>约 70 分钟</td><td>1.25</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 积分排行 -->
+  <section class="block" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Leaderboard</span>
+        <h2>每日大赛积分排行与标签筛选</h2>
+        <p>下方展示的是近 7 期每日大赛的积分累计示例。可通过标签筛选查看不同分组的排行情况，点击“查看点评”可展开当期简要复盘。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="排行分组筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="entry" type="button">入门组</button>
+        <button class="chip" data-filter="mid" type="button">进阶组</button>
+        <button class="chip" data-filter="chal" type="button">挑战组</button>
+      </div>
+
+      <div class="table-wrap">
+        <table id="rankTable">
+          <thead>
+            <tr><th scope="col">名次</th><th scope="col">参与者</th><th scope="col">分组</th><th scope="col">近 7 期积分</th><th scope="col">连胜</th></tr>
+          </thead>
+          <tbody>
+            <tr data-group="chal"><td class="rank">1</td><td>夜航舟</td><td>挑战组</td><td class="score">418 分</td><td>6 天</td></tr>
+            <tr data-group="mid"><td class="rank">2</td><td>清砚</td><td>进阶组</td><td class="score">386 分</td><td>5 天</td></tr>
+            <tr data-group="chal"><td class="rank">3</td><td>白露未晞</td><td>挑战组</td><td class="score">371 分</td><td>4 天</td></tr>
+            <tr data-group="mid"><td class="rank">4</td><td>拾光者老陈</td><td>进阶组</td><td class="score">342 分</td><td>4 天</td></tr>
+            <tr data-group="entry"><td class="rank">5</td><td>南樘</td><td>入门组</td><td class="score">305 分</td><td>7 天</td></tr>
+            <tr data-group="entry"><td class="rank">6</td><td>小满不困</td><td>入门组</td><td class="score">289 分</td><td>3 天</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前筛选条件下暂无符合的排行数据。</p>
+
+      <div class="interact-bar">
+        <button class="mini-btn" id="commentToggle" type="button" aria-expanded="false">💬 查看当期点评</button>
+        <button class="mini-btn" id="authorBtn" type="button">🧑 作者信息</button>
+      </div>
+
+      <div class="comment-panel" id="commentPanel">
+        <div class="comment"><b>夜航舟：</b>挑战组第 7 期的后半程丢分较多，下一期会更注意开局的节奏分配。</div>
+        <div class="comment"><b>清砚：</b>进阶组的分档区间设置得比较合理，名次靠后的参与者也不会完全没有收获。</div>
+        <div class="comment"><b>组委会：</b>感谢反馈。本期每日大赛的复核通道将在结果公示后 48 小时内保持开放。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事资讯 -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2>mrds17fum每日大赛赛事资讯与动态解读</h2>
+        <p>围绕每日大赛的赛制调整、分组优化与奖励变化，这里持续整理与解读最新动态，帮助参与者快速把握规则边界。</p>
+      </div>
+
+      <div class="grid-3" id="newsGrid">
+        <article class="card" data-keywords="赛制 调整 分组 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛赛制调整讨论现场" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">赛制调整</span>
+          <h3>分组匹配窗口延长至 20 分钟</h3>
+          <p>为进一步减少同组能力差距，每日大赛将 18:30 之后的匹配窗口从 10 分钟延长至 20 分钟。延长后的匹配过程不改变 20:00 的开赛时间。</p>
+        </article>
+        <article class="card" data-keywords="积分 结算 连胜 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛积分结算数据图表" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">积分规则</span>
+          <h3>连胜加成上限调整为 15%</h3>
+          <p>连胜加成在超过 7 天后不再继续递增，上限固定为 15%。此举意在让长期参与者获得稳定回报，同时避免单一体量过度放大。</p>
+        </article>
+        <article class="card" data-keywords="奖励 发放 周期 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛奖励发放流程说明" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">奖励发放</span>
+          <h3>结算与发放合并为同一周期</h3>
+          <p>积分结算与奖励发放改为同一周期内完成，次日 10:00 前可同时查到积分变动与激励记录，减少参与者的等待与反复查询。</p>
+        </article>
+        <article class="card" data-keywords="复核 申诉 流程 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛复核申诉流程说明" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">复核机制</span>
+          <h3>复核申请新增结果回执</h3>
+          <p>提交复核后将收到一条包含受理编号的回执，可在赛事资讯栏目凭编号查询处理进度，避免重复提交相同的复核请求。</p>
+        </article>
+        <article class="card" data-keywords="新手 入门 指引 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="新手参与mrds17fum每日大赛的入门指引场景" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">新手指引</span>
+          <h3>入门组新增首个三日引导场</h3>
+          <p>新参与者在首次报名后会自动进入三日引导场，场次时长更短、分档更细，帮助在正式进入每日大赛节奏前完成适应。</p>
+        </article>
+        <article class="card" data-keywords="节假日 特别场 每日大赛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛节假日特别场安排" width="700" height="394" loading="lazy">
+          </div>
+          <span class="tagline">特别场次</span>
+          <h3>节假日特别场次提前公示</h3>
+          <p>节假日期间的每日大赛将采用特别场次安排，场次数与分组比例会提前 3 天公示，方便参与者调整本地的行程与参与计划。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="newsEmpty">没有找到匹配“<span id="newsKeyword"></span>”的赛事资讯，请尝试“赛制”“积分”“奖励”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 mrds17fum每日大赛的常见问题</h2>
+        <p>以下问题来自参与者在报名与结算环节的高频疑问，答案以现行规则为准。规则如有更新，以本页公示内容为最新口径。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每日大赛需要提前多少天报名？<span class="ico">+</span></button>
+          <div class="faq-a"><p>当期报名在开赛日 10:00 开放，18:30 截止，无需提前多日预约。若希望进入特定分组，建议在 14:00 前完成报名确认，以便系统在匹配时参考你的分组意向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中途缺席会扣分吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不会扣分，但会重置连胜计数并减少一次有效出勤记录。基础分只在完成有效记录时发放，缺席的当期不产生基础分，此前的累计积分不受影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以同时参与多档分组吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不可以。每位参与者每期每日大赛只能进入一个分组，分组在 18:30 报名截止后锁定，开赛后无法更换或重复进入其他分组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">积分排行多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a"><p>当期数据在 22:30 封存，次日 10:00 前完成换算并更新排行。排行展示的是截至最近一次结算的累计值，不包含正在进行中的当期数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对积分结果有异议怎么处理？<span class="ico">+</span></button>
+          <div class="faq-a"><p>在结果公示后 48 小时内提交复核申请，系统会以封存数据为准进行核对。复核结论将在三个工作日内反馈，如确需调整，会同步更新公示的积分与排名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名入口 -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>加入今晚的 mrds17fum每日大赛</h2>
+          <p>报名通道将在 18:30 关闭，20:00 正式开赛。建议在参赛前先确认分组意向与作息安排，完整规则可在赛制规则栏目查阅。</p>
+          <div class="btn-row">
+            <button class="btn btn-ghost" id="joinBtn" type="button">填写报名意向</button>
+            <a href="#faq" class="btn" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.45);">先看常见问题</a>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="mrds17fum每日大赛报名入口与参与者准备场景" width="700" height="420" loading="lazy" style="border-radius:14px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>mrds17fum每日大赛</h4>
+        <p>以每日开赛的稳定节奏组织赛事，公开赛程、透明积分、及时反馈。本页内容为 mrds17fum每日大赛的信息展示与规则说明，所有数据以站内公示为准。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul class="foot-links">
+          <li><a href="#intro">赛事概览</a></li>
+          <li><a href="#schedule">每日赛程</a></li>
+          <li><a href="#rules">赛制规则</a></li>
+          <li><a href="#rank">积分排行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与支持</h4>
+        <ul class="foot-links">
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名入口</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务时间</h4>
+        <p>报名受理：每日 10:00–18:30<br>赛程咨询：每日 14:00–22:00<br>复核受理：结果公示后 48 小时内</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 mrds17fum每日大赛 · 内容仅供信息参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody">本页内容由 mrds17fum每日大赛信息组整理维护，长期跟踪赛程、积分与规则变化，确保公示口径与实际执行保持一致。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮（滚动） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec,i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  var newsGrid = document.getElementById('newsGrid');
+  var newsEmpty = document.getElementById('newsEmpty');
+  var newsKeyword = document.getElementById('newsKeyword');
+  var newsCards = Array.prototype.slice.call(newsGrid.querySelectorAll('.card'));
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      newsCards.forEach(function(c){ c.style.display = ''; });
+      newsEmpty.classList.remove('show');
+      searchTip.classList.remove('show');
+      return;
+    }
+    var matched = 0;
+    newsCards.forEach(function(c){
+      var text = (c.textContent + ' ' + (c.getAttribute('data-keywords')||'')).toLowerCase();
+      var hit = text.indexOf(q) > -1;
+      c.style.display = hit ? '' : 'none';
+      if(hit) matched++;
+    });
+    newsKeyword.textContent = searchInput.value.trim();
+    newsEmpty.classList.toggle('show', matched === 0);
+    searchTip.textContent = '“' + searchInput.value.trim() + '” 匹配到 ' + matched + ' 条赛事资讯';
+    searchTip.classList.add('show');
+    if(matched > 0){
+      document.getElementById('news').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      newsCards.forEach(function(c){ c.style.display = ''; });
+      newsEmpty.classList.remove('show');
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* 排行标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var rankRows = Array.prototype.slice.call(document.querySelectorAll('#rankTable tbody tr'));
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      rankRows.forEach(function(row){
+        var hit = (f === 'all' || row.getAttribute('data-group') === f);
+        row.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      emptyHint.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    toast(on ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.textContent = on ? '★ 已收藏赛程' : '☆ 收藏赛程';
+    toast(on ? '赛程已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制'); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).then(function(){ toast('分享已发出'); }, function(){ toast('已取消分享'); });
+    }else{
+      toast('可复制页面链接后分享给好友');
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentPanel = document.getElementById('commentPanel');
+  commentToggle.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '💬 收起当期点评' : '💬 查看当期点评';
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('open');
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '本页内容由 mrds17fum每日大赛信息组整理维护，长期跟踪赛程、积分与规则变化，确保公示口径与实际执行保持一致。内容更新时间为 2026 年 12 月 3 日。');
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('报名意向后台已记录（示例）', '当前演示环境下不收集任何个人信息。实际报名请以站内报名入口开放时的正式流程为准，报名截止时间为每日 18:30。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
